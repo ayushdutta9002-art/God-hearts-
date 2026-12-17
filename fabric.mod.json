@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "megahearts",
+  "version": "${version}",
+  "name": "Mega Hearts",
+  "description": "60 hearts, super slow damage, immortal with armor.",
+  "environment": "*",
+  "entrypoints": { "main": ["com.megahearts.MegaHearts"] },
+  "depends": {
+    "fabricloader": ">=0.15.0",
+    "minecraft": "1.20.1",
+    "java": ">=17",
+    "fabric-api": "*"
+  }
+}
